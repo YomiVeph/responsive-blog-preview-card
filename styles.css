@@ -1,0 +1,119 @@
+:root {
+  --color-primary-text: #111111;
+  --color-secondary-text: #6b6b6b;
+  --color-background: #fad04e;
+  --color-background-alt: #ffffff;
+  --font-family: "Figtree", sans-serif;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: calc(100% * 0.625);
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url(../assets/fonts/Figtree-Regular.woff2) format("woff2"),
+    url(../assets/fonts/Figtree-Regular.woff) format("woff");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url(../assets/fonts/Figtree-Bold.woff2) format("woff2"),
+    url(../assets/fonts/Figtree-Bold.woff) format("woff");
+  font-weight: 800;
+  font-style: normal;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-background);
+  color: var(--color-primary-text);
+  line-height: 1.5;
+  font-size: 1.4rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.blog-preview-card {
+  background-color: var(--color-background-alt);
+  border-radius: 1.2rem;
+  padding: clamp(2.4rem, 1vw, 3.2rem);
+  display: flex;
+  flex-direction: column;
+  max-width: 45rem;
+}
+
+.blog-image img {
+  width: 100%;
+  border-radius: 1rem;
+}
+
+.content {
+  margin-block-start: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  justify-content: start;
+  margin-block-end: 1.2rem;
+}
+
+.button-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4rem 1.2rem;
+  background-color: var(--color-background);
+  border-radius: 0.4rem;
+  max-width: 9rem;
+}
+
+.button-content p {
+  font-weight: 800;
+  color: var(--color-primary-text);
+  font-size: 1.4rem;
+}
+
+.date {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--color-secondary-text);
+}
+
+.title {
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: var(--color-primary-text);
+}
+
+.description {
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: var(--color-secondary-text);
+  line-height: 1.6;
+}
+
+.owner {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: start;
+  gap: 1.2rem;
+}
+
+.owner-name {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--color-primary-text);
+}
